@@ -1,6 +1,6 @@
 ## Description
 
-This exercise models a LAMP based website for which most of the traffic is read-only. By exploiting the lack of shared session between requests, the read-only view of the site can be scaled horizontally
+This exercise engineers a continuous integration build process that deploys a website service to dev, test, stage, or production automatically based on a commit to a particular git repo branch in GitHub. ideally this will be the same website service as developed in an earlier exercise.
 
 ![](https://raw.githubusercontent.com/huit/cloud-boot-camp/master/images/Continuous_Integration_in_AWS.png)
 
@@ -10,8 +10,10 @@ The solution will automatically deploy a horizontally scaled  website in AWS, im
 
 ### Architectural features
 
-1. Use multiple availability zones for both the instances and databases.
-2. Use a fault tolerant RDS Mysql database instances
+1. GitHub will integrate using web-hooks with a deployed Jenkins server (autoscaled)
+2. Jenkins will utilize CloudFormation to deploy infrastructure, and will publish build artifacts to an S3 bucket or similar service such as ArtiFactory.
+3. A Full build instigated by Jenkins will produce a full running service, including a relevant CNAME but with an optional CloudFront layer.
+
 3. Define autoscaling groups and LaunchConfigs to create the scaled tier
 4. Base the web app on plain Drupal
 5. Use an Elastic Load Balancer to distribute read-only web traffic across instances.
@@ -20,7 +22,11 @@ The solution will automatically deploy a horizontally scaled  website in AWS, im
 
 ### Deployment features
 
-1. The entire system must be able to be deployed automatically with a single command.
+1. The entire system must be able to be deployed automatically with a single command executed by a Jenkins service.
+2. The Jenkins service ought to be automatically deployed as well.
+3. Deployment type (dev, test, stage, prod) must come from the same codebase (12 Factor).
+
+
 2. Static data should be kept in an S3 bucket or locally and deployed remotely on demand.
 3. Configuration details of the resource URL and credentials should be dynamically injected into instances following [12 Factor](http://12factor.net) standards.
 4. Separate build, release, and run stages where possible.
