@@ -16,7 +16,7 @@ The solution will automatically deploy a horizontally scaled  website in AWS, im
 4. Base the web app on plain Drupal
 5. Use an Elastic Load Balancer to distribute read-only web traffic across instances.
 6. Use an isolated instance and autoscaling group to provide write access to the site.
-7 Use Route53 and CNAMEs to given the read-only and writable endpoint useful hostnames.
+7. Use Route53 and CNAMEs to given the read-only and writable endpoint useful hostnames.
 
 ### Deployment features
 
