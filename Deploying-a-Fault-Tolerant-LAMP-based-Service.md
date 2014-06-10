@@ -20,7 +20,7 @@ The solution will automatically deploy a horizontally scaled  website in AWS, im
 
 ### Deployment features
 
-1. The entire system must be able to be deployed automatically  with a single command.
+1. The entire system must be able to be deployed automatically with a single command.
 2. Static data should be kept in an S3 bucket or locally and deployed remotely on demand.
 3. Configuration details of the resource URL and credentials should be dynamically injected into instances following [12 Factor](http://12factor.net) standards.
 4. Separate build, release, and run stages where possible.
@@ -30,6 +30,7 @@ The solution will automatically deploy a horizontally scaled  website in AWS, im
 1. All code and artifacts should be put into a single GitHub repository, unless pulling in code from external sources.
 2. Document your code layout and build process
 3. Document how to deploy, update, and destroy the running service using CloudFormation or similar orchestration. 
+4. Document settings and tuning needed to ensure graceful failover.
 4. Ensure that sensitive data and configs are kept separate from code and artifacts, in keeping with [12 Factor](http://12factor.net) standards.
 
 ### Demonstration of Resiliency
