@@ -24,6 +24,10 @@ The solution will automatically deploy a horizontally scaled  website in AWS, im
 2. Static data should be kept in an S3 bucket or locally and deployed remotely on demand.
 3. Configuration details of the resource URL and credentials should be dynamically injected into instances following [12 Factor](http://12factor.net) standards.
 4. Separate build, release, and run stages where possible.
+5. Use `cloud-init` to bootstrap build and environment injection into instances
+6. Encapsulate the instance build process as either 
+ * a startup phase of the instance, or 
+ * as a AMI build process that builds a disk image ahead of time.
 
 ### Documentation
 
