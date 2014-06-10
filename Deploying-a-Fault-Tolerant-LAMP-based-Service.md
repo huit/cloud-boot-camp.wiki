@@ -33,7 +33,6 @@ The solution will automatically deploy a horizontally scaled  website in AWS, im
 ### Demonstration of Resiliency
 
 1. Demonstrate that the site remains up and responsive to the following failures:
-
-** Failure of the master RDS instance
-** Failure of an individual instance
-** Failure of ALL object in a given availability zone.
+ * Failure of the master RDS instance
+ * Failure of an individual instance
+ * Failure of ALL object in a given availability zone.
