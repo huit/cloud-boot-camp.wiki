@@ -1,7 +1,6 @@
 Welcome to the cloud-boot-camp wiki!
 
-Misc. stuff:
-(Some links may be also elsewhere in this repo... this is just things we hit today.)
+### Misc. useful links
 
 Start here! 
 https://cloudhacks.signin.aws.amazon.com/console
@@ -12,3 +11,5 @@ https://aws.amazon.com/training/
 
 CloudFormer template creation tool:
 https://aws.amazon.com/developertools/6460180344805680
+
+http://docs.aws.amazon.com/cli/latest/reference/cloudformation/create-stack.html
