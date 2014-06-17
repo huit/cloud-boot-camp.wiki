@@ -1,4 +1,4 @@
-** Creating a Fork**
+**Creating a Fork**
 
 1. Navigate on GitHub to the repository you wish to Fork.
 
