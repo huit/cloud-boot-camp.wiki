@@ -20,7 +20,7 @@ Yours is located in your repository on the right about 3/4 of the way down the p
 
 6.  You will now see a directory called cloud-boot-camp-linux-ex1 in the directory that you created and changed to previously. (this exercise only, may be different in the future)
 
-# **Syncing Your Recently Forked Repository**
+**#Syncing Your Recently Forked Repository**
 
 1.  `git remote add upstream https://github.com/huit/cloud-boot-camp-linux-ex1.git`
 
@@ -40,7 +40,7 @@ Make your modifications to README.md
 3. `git push`
 
 
-# **Create a Pull Request to submit your changes to the Master for approval**
+**#Create a Pull Request to submit your changes to the Master for approval**
 
 1. Login to your account on GitHub
 
@@ -49,14 +49,14 @@ Make your modifications to README.md
 3.  This “Pull Request” of your changes will go to Rob for approval.
 
 
-# **Updating git to reflect all changes from the Master**
+**#Updating git to reflect all changes from the Master**
 
 Each day you should run the below at the command line:
 
 `git fetch upstream`
 
 
-# **Create a new repository on the command line**
+**#Create a new repository on the command line**
 
 `touch README.md`
 
@@ -70,7 +70,7 @@ Each day you should run the below at the command line:
 
 `git push -u origin master`
 
-# **Push an existing repository from the command line**
+**#Push an existing repository from the command line**
 
 `git remote add origin https://github.com/huit/AWS-HA-Drupal.git`
 
