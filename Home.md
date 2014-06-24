@@ -13,3 +13,8 @@ CloudFormer template creation tool:
 https://aws.amazon.com/developertools/6460180344805680
 
 http://docs.aws.amazon.com/cli/latest/reference/cloudformation/create-stack.html
+
+
+For viewing JSON nicely formatted in a browser:
+http://jsonview.com/ or
+https://addons.mozilla.org/en-US/firefox/addon/10869/
