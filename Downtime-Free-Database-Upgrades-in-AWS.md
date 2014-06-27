@@ -1,6 +1,6 @@
 ## Description
 
-This exercise models a process where a heavily taxes site -- basked by a MySQL database -- can be upgraded in situ to a more robust RDS instance type.
+This exercise models a process where a heavily taxed site -- backed by a MySQL database -- can be upgraded in situ to a more robust RDS instance type.
 
 ![](https://raw.githubusercontent.com/huit/cloud-boot-camp/master/images/DB_Upgrades.png)
 
